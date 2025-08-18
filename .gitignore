@@ -1,0 +1,25 @@
+# venv / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# editors
+.vscode/
+.idea/
+
+# build & artifacts
+dist/
+build/
+*.egg-info/
+
+# data / checkpoints / logs
+data/
+outputs/
+checkpoints/
+*.pt
+*.bin
+*.log
+
+# OS
+.DS_Store
